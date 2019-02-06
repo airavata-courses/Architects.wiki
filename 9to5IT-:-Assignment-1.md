@@ -58,16 +58,21 @@ Change directory to search-filter/
 > cd search-filter/
 
 install python package virtualenv
-> pip install virtualenv
+> python3 -m venv searchfilter-env
 
-Start python virtual environment
-> source Search_filter_backend/bin/activate
+Start python virtual environment :- 
+ 
+For Linux and MAC:
+> source searchfilter-env/bin/activate
+
+For Windows:
+> searchfilter-env\Scripts\activate.bat
 
 install python requirements.txt
 > pip install -r requirements.txt
 
 run Python file
-> python3 index.py
+> python index.py
 > cd..
 
 Step 2: Set up api-server
