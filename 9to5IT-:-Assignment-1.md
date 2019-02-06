@@ -34,6 +34,13 @@ We have developed four micro-services:
 
 The front end of the application is implemented in React.
 
+# Pre-requisite :
+- Python 3.7 : https://www.python.org/downloads/release/python-370/
+- Java SE JDK 1.8 : https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
+- Node v11.6.0 : https://www.npmjs.com/get-npm
+- Maven : http://ftp.wayne.edu/apache/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip
+
+
 # Steps to start the application :
 Clone The Repo: https://github.com/airavata-courses/Architects 
 > git clone https://github.com/airavata-courses/Architects
