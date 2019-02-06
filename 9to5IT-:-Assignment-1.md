@@ -32,3 +32,4 @@ We have developed three micro-services:
 
 The front end of the application is implemented in React.
 
+# Steps to start the application :
