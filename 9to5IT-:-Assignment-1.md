@@ -20,7 +20,7 @@ A Portal for free Lancers and Organizations to meet. The users of the Portal can
 
 # Microservices
 
-We three micro-services:
+We have developed three micro-services:
 * User management - We have made use of Node.js for this micro-service. It will take the users details entered in the registration form and store in the database. It will also fetch data from the database the user to be displayed on the home page. If the user has to add a project , he has to login using his email id and password.
 
 * Add Project - This micro-service is built in Java SpringBoot. This feature ensures that the user can add projects once he is logged in. The added project will be displayed in the home page as soon as the user enters the respective details of the project and clicks on add project.
