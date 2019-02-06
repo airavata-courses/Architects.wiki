@@ -18,6 +18,9 @@ A Portal for free Lancers and Organizations to meet. The users of the Portal can
 # Napkin diagram
 ![Napkin Diagram for 9to5IT](https://github.com/airavata-courses/Architects/blob/master/Napkin_Diagram.png)
 
+# Architecture diagram
+![Architecture Diagram for 9to5IT](https://github.com/airavata-courses/Architects/blob/master/Architecture.png)
+
 # Microservices
 
 We have developed three micro-services:
