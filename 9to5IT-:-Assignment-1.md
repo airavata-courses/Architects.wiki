@@ -49,8 +49,8 @@ Clone The Repo: https://github.com/airavata-courses/Architects
 Change directory to Architects/
 > cd Architects/
 
-Checkout branch to development
-> git checkout development
+Checkout branch to Development
+> git checkout Development
 
 Step 1: Set up Search and filter
 
