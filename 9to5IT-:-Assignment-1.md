@@ -57,7 +57,10 @@ Step 1: Set up Search and filter
 Change directory to search-filter/
 > cd search-filter/
 
-install python package virtualenv
+Install python package virtualenv
+> pip install virtualenv
+
+Create searchfilter-env Environment
 > python3 -m venv searchfilter-env
 
 Start python virtual environment :- 
