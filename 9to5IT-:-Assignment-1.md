@@ -17,3 +17,15 @@ A Portal for free Lancers and Organizations to meet. The users of the Portal can
 
 # Napkin diagram
 ![Napkin Diagram for 9to5IT](https://github.com/airavata-courses/Architects/blob/master/Napkin_Diagram.png)
+
+# Microservices
+
+We three micro-services:
+* User management - We have made use of Node.js for this micro-service. It will take the users details entered in the registration form and store in the database. It will also fetch data from the database the user to be displayed on the home page. If the user has to add a project , he has to login using his email id and password.
+
+* Add Project - This micro-service is built in Java SpringBoot. This feature ensures that the user can add projects once he is logged in. The added project will be displayed in the home page as soon as the user enters the respective details of the project and clicks on add project.
+
+* Search - The Search micro-service has been developed using Flask. The user can search for both projects as well as people by using this micro service.
+
+The front end of the application is implemented in React.
+
