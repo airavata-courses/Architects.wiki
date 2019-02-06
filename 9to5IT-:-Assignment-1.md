@@ -51,4 +51,4 @@ Change directory to Architects/
 Checkout branch to development
 > git checkout development
 
-* To be continued
+
