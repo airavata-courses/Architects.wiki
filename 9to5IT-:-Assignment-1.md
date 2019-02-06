@@ -1,5 +1,5 @@
 # Description
-A Portal for free Lancers and Organizations to meet. The users of the Portal can view the projects available, the free lancers who have signed up and also search for the projects or people for their choice!
+A Portal for freelancers and Organizations to meet. The users of the Portal can view the projects available, the freelancers who have signed up and also search for the projects or people for their choice!
 
 # Technologies
 * Microservices: 
