@@ -102,7 +102,7 @@ Start Node server
 > npm start
 > cd..
 
-Step 4: Setup project-module
+# Step 4: Setup project-module
 
 Change directory to project-module/
 > cd project-module/
@@ -114,7 +114,7 @@ Execute the Application jar file in target folder.
 > java -jar target/9to5IT-0.0.1-SNAPSHOT.jar
 > cd..
 
-Step 5: Start the UI client.
+# Step 5: Start the UI client.
 
 Change directory to usr-module/
 > cd ui-module
