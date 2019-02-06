@@ -130,7 +130,7 @@ Client side:
 URL: http://localhost:3000/
 
 
-Contact:
+# Contact:
 
 Harish Maruthi : hmaruthi@iu.edu
 
