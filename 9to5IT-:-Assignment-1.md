@@ -52,7 +52,7 @@ Change directory to Architects/
 Checkout branch to Development
 > git checkout Development
 
-Step 1: Set up Search and filter
+# Step 1: Set up Search and filter
 
 Change directory to search-filter/
 > cd search-filter/
@@ -78,7 +78,7 @@ run Python file
 > python index.py
 > cd..
 
-Step 2: Set up api-server
+# Step 2: Set up api-server
 
 Change directory to api-server/
 > cd api-server/
@@ -90,7 +90,7 @@ Start Node server
 > npm start
 > cd..
 
-Step 3: Set up usr-module
+# Step 3: Set up usr-module
 
 Change directory to usr-module/
 > cd usr-module/
