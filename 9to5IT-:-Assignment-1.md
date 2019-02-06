@@ -36,6 +36,12 @@ The front end of the application is implemented in React.
 
 # Steps to start the application :
 * Clone The Repo: https://github.com/airavata-courses/Architects 
-git clone https://github.com/airavata-courses/Architects
+> git clone https://github.com/airavata-courses/Architects
 
-* 
+* Change directory to Architects/
+> cd Architects/
+
+* Checkout branch to development
+> git checkout development
+
+* To be continued
