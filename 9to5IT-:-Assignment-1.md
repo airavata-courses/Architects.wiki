@@ -39,9 +39,10 @@ The front end of the application is implemented in React.
 - Java SE JDK 1.8 : https://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html
 - Node v11.6.0 : https://www.npmjs.com/get-npm
 - Maven : http://ftp.wayne.edu/apache/maven/maven-3/3.6.0/binaries/apache-maven-3.6.0-bin.zip
+- Pip : https://pip.pypa.io/en/stable/installing/
 
 
-# Steps to start the application :
+# Steps to clone the Repository:
 Clone The Repo: https://github.com/airavata-courses/Architects 
 > git clone https://github.com/airavata-courses/Architects
 
@@ -50,5 +51,89 @@ Change directory to Architects/
 
 Checkout branch to development
 > git checkout development
+
+Step 1: Set up Search and filter
+
+Change directory to search-filter/
+> cd search-filter/
+
+install python package virtualenv
+> pip install virtualenv
+
+Start python virtual environment
+> source Search_filter_backend/bin/activate
+
+install python requirements.txt
+> pip install -r requirements.txt
+
+run Python file
+> python3 index.py
+> cd..
+
+Step 2: Set up api-server
+
+Change directory to api-server/
+> cd api-server/
+
+Install NPM dependencies
+> npm install
+
+Start Node server
+> npm start
+> cd..
+
+Step 3: Set up usr-module
+
+Change directory to usr-module/
+> cd usr-module/
+
+Install NPM dependencies
+> npm install
+
+Start Node server
+> npm start
+> cd..
+
+Step 4: Setup project-module
+
+Change directory to project-module/
+> cd project-module/
+
+Run the Maven command to create the jar file
+> mvn package
+
+Execute the Application jar file in target folder.
+> java -jar target/9to5IT-0.0.1-SNAPSHOT.jar
+> cd..
+
+Step 5: Start the UI client.
+
+Change directory to usr-module/
+> cd ui-module
+
+Install NPM dependencies
+> npm install
+
+Start the React Applicatiom
+> npm start
+
+Client side:
+
+URL: http://localhost:3000/
+
+
+Contact:
+
+Harish Maruthi : hmaruthi@iu.edu
+
+Adithya HS : hsadi@iu.edu
+
+Deepak Hanumanthaiah : dhanuman@iu.edu
+
+
+
+
+
+
 
 
