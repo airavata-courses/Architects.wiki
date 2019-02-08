@@ -60,16 +60,19 @@ Change directory to search-filter/
 Install python package virtualenv
 > pip install virtualenv
 
-Create searchfilter-env Environment
+Additional installation for Windows:
+> pip install virtualenvwrapper-win
+
+Create searchfilter-env Environment for linux and mac :- 
 > python3 -m venv searchfilter-env
 
+Create searchfilter-env Environment for Windows :- 
+> mkvirtualenv searchfilter-env
+
 Start python virtual environment :- 
- 
 For Linux and MAC:
 > source searchfilter-env/bin/activate
 
-For Windows:
-> searchfilter-env\Scripts\activate.bat
 
 install python requirements.txt
 > pip install -r requirements.txt
