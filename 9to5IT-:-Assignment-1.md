@@ -54,6 +54,8 @@ Checkout branch to Development
 
 # Step 1: Set up Search and filter
 
+> Open a new terminal window
+
 Change directory to search-filter/
 > cd search-filter/
 
@@ -79,9 +81,11 @@ install python requirements.txt
 
 run Python file
 > python index.py
-> cd..
+
 
 # Step 2: Set up api-server
+
+> Open a new terminal window
 
 Change directory to api-server/
 > cd api-server/
@@ -91,9 +95,11 @@ Install NPM dependencies
 
 Start Node server
 > npm start
-> cd..
+
 
 # Step 3: Set up usr-module
+
+> Open a new terminal window
 
 Change directory to usr-module/
 > cd usr-module/
@@ -103,9 +109,11 @@ Install NPM dependencies
 
 Start Node server
 > npm start
-> cd..
+
 
 # Step 4: Setup project-module
+
+> Open a new terminal window
 
 Change directory to project-module/
 > cd project-module/
@@ -115,9 +123,11 @@ Run the Maven command to create the jar file
 
 Execute the Application jar file in target folder.
 > java -jar target/9to5IT-0.0.1-SNAPSHOT.jar
-> cd..
+
 
 # Step 5: Start the UI client.
+
+> Open a new terminal window
 
 Change directory to usr-module/
 > cd ui-module
