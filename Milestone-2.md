@@ -1,4 +1,4 @@
-This Milestone is about Continuous integration and Continuous Deployment
+This Milestone is about Continuous integration - Continuous Deployment And Services Management
 
 ## 1. Jenkins: CI and CD
 * ### pipelines
