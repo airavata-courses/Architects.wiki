@@ -1,6 +1,6 @@
 This Milestone is about Continuous integration and Continuous Deployment
 
-## 1. Jenkins: ### ### ### CI and CD
+## 1. Jenkins: CI and CD
 ### pipelines
 We have configured 
 
@@ -9,4 +9,4 @@ We have configured
 ### commit triggers deployment
 
 
-## 2. Zookeeper: ### Service Discovery
+## 2. Zookeeper: Service Discovery
