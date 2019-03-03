@@ -2,7 +2,8 @@ This Milestone is about Continuous integration - Continuous Deployment And Servi
 
 ## 1. Jenkins: CI and CD
 * ### pipelines
-We have configured 
+We have configured ....bla bla
+* * [Jenkins Configuration for Project Management module](https://github.com/airavata-courses/Architects/wiki/Jenkins:-Add-Projects)
 
 * ### jenkins
 
