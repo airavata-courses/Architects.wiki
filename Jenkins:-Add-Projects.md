@@ -1,6 +1,7 @@
 # Jenkins URL to 'Add Projects' Module.
 
 [Jenkins URL](http://149.165.171.32:8080/job/Architects_Addprojects)
+http://149.165.171.32:8080/job/Architects_Addprojects
 
 # Configuration:
 `cd /home/ubuntu/repos/project-module;`
