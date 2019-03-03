@@ -18,7 +18,8 @@ There are 5 instances running on jetstream using the openstack API. Jenkins is r
 Each job includes steps to get the latest code from git, generate a docker image and run the container using the latest Docker image, and deploy to the remote instance where containers consisting of the micro-service runs. 
 As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build the docker image and run the container on the instance. This is how we achieve Continuous Integration and Deployment.
 
-The 5 free style jobs in Jenkins are  namely Architects_Addprojects, Architects_UI, Architects_Usrmgmt, Architects_Search_filter and Architects_Apiserver. Along with the pipeline named Main Pipeline.
+The 5 free style jobs in Jenkins are  namely Architects_Addprojects, Architects_UI, Architects_Usrmgmt, Architects_Search_filter and Architects_Apiserver. 
+Along with the pipeline named Main Pipeline.
 We will mail the credentials for Jenkins  if required. 
 
 Further, any users can find the Docker image of the Latest code at : https://cloud.docker.com/repository/docker/dhanuman/architects2019
