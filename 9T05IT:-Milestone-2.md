@@ -1,6 +1,29 @@
 # Architecture diagram
 ![Architecture Diagram for 9to5IT](https://github.com/airavata-courses/Architects/blob/master/Architecture_Zookeeper.png)
 
+### Design Details:
+
+* Git Branches: There are 5 feature branches for each of the 5 microservices in the system. [UI(react)](https://github.com/airavata-courses/Architects/tree/user_interface) , [API routing gateway and Authentication server](https://github.com/airavata-courses/Architects/tree/api-srvr), [search/find service (python)](https://github.com/airavata-courses/Architects/tree/search_filter), [project management (Java Spring)](https://github.com/airavata-courses/Architects/tree/add_projects), [User management (node)](https://github.com/airavata-courses/Architects/tree/usr-mgmt).
+
+[APPLICATION USE CASES](https://github.com/airavata-courses/Architects/wiki/User-Stories)
+
+* Jenkins: is configured to pull the code for each commit into any of these code repos and build those services for each of the commits on them. There is a pipeline job which builds and brings up all the services.
+
+* Zookeeper: Zookeeper should be up and running before all the build at a given host. Service discovery. All the services upon startup register themselves with zookeeper.
+
+* There are 5 different Virtual Machines on the jetstream which we have used to build and deploy our services using jenkins.
+
+VMs: 
+project module: ssh ubuntu@149.165.169.58
+api module: ssh ubuntu@149.165.168.94
+ui module: ssh ubuntu@149.165.170.200
+search module: ssh ubuntu@149.165.169.54
+user module: ssh ubuntu@149.165.157.205 
+
+* Dockers are used to containerize and have sandbox for each services with required dependency on the above VMs.
+
+* API server queries the zookeeper server for each request and forwards it to the designated backend service and returns the response to UI service. API server is also responsible for authorizing requests which is useful in exposing the API for external world.
+
 # Main Goals
 
 1. Implement CI/CD.
@@ -18,7 +41,7 @@ There are 5 instances running on jetstream using the openstack API. Jenkins is r
 Each job includes steps to get the latest code from git, generate a docker image and run the container using the latest Docker image, and deploy to the remote instance where containers consisting of the micro-service runs. 
 As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build the docker image and run the container on the instance. This is how we achieve Continuous Integration and Deployment.
 
-The 5 free style jobs in Jenkins are  namely Architects_Addprojects, Architects_UI, Architects_Usrmgmt, Architects_Search_filter and Architects_Apiserver. 
+The 5 free style jobs in Jenkins are  namely [Architects_Addprojects](https://github.com/airavata-courses/Architects/wiki/Jenkins:-Add-Projects), Architects_UI, Architects_Usrmgmt, Architects_Search_filter and Architects_Apiserver. 
 Along with the pipeline named Main Pipeline.
 We will mail the credentials for Jenkins  if required. 
 
