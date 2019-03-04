@@ -29,5 +29,8 @@ The docker image is named based on the latest commit, it is named in the format:
 
 Any user can pull the docker image and run it in a docker environment to get the respective service running in a container with the latest code.
 
+Application can be accessed at: http://149.165.170.200:3000
+
+
 
 ## 2. Zookeeper: Service Discovery
