@@ -36,30 +36,39 @@ user module: ubuntu@149.165.157.205
  
 # Continuous Integration and Deployment
 
-There are 5 instances running on jetstream using the openstack API. Jenkins is running on the instance at http://149.165.171.32:8080. There are 5 free style jobs catering to each Micro-service, and a main pipeline which builds all of the 5 services in a designated order. 
+There are 5 instances running on jetstream using the OpenStack API. Jenkins is running on the instance at http://149.165.171.32:8080. There are 5 freestyle jobs catering to each Micro-service and the main pipeline which builds all of the 5 services in a designated order. 
 
 Each job includes steps to get the latest code from git, generate a docker image and run the container using the latest Docker image, and deploy to the remote instance where containers consisting of the micro-service runs. 
-As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is build the docker image and run the container on the instance. This is how we achieve Continuous Integration and Deployment.
+As soon as any changes are pushed to a microservice branch in Github, it's associated pipeline is triggered in Jenkins where it is building the docker image and run the container on the instance. This is how we achieve Continuous Integration and Deployment.
 
-The 5 free style jobs in Jenkins are  namely [Architects_Addprojects](https://github.com/airavata-courses/Architects/wiki/Jenkins:-Add-Projects), Architects_UI, Architects_Usrmgmt, Architects_Search_filter and Architects_Apiserver. 
+The 5 freestyle jobs in Jenkins are namely [Architects_Addprojects](https://github.com/airavata-courses/Architects/wiki/Jenkins:-Add-Projects), Architects_UI, Architects_Usrmgmt, Architects_Search_filter and Architects_Apiserver. 
 Along with the pipeline named Main Pipeline.
-We will mail the credentials for Jenkins  if required. 
+We will mail the credentials for Jenkins if required. 
 
-Further, any users can find the Docker image of the Latest code at : https://cloud.docker.com/repository/docker/dhanuman/architects2019
+Further, any users can find the Docker image of the Latest code at: https://cloud.docker.com/repository/docker/dhanuman/architects2019
 
 The docker image is named based on the latest commit, it is named in the format:
 "ServiceName"_"LatestCommit"_2019
 
 Any user can pull the docker image and run it in a docker environment to get the respective service running in a container with the latest code.
 
-Application can be accessed at: http://149.165.170.200:3000
+The application can be accessed at http://149.165.170.200:3000
 
 
 
 ## 2. Zookeeper: Service Discovery
 
+# What is a zookeeper?
+ZooKeeper is a distributed coordination service to manage a large set of hosts. Co-ordinating and managing a service in a distributed environment is a complicated process. ZooKeeper solves this issue with its simple architecture and API.
 
-# Improvements from last milestone:
+# How is Zookeeper implemented in 9to5IT?
+A server(leader) runs in a separate instance and the services --addProjects, apiServer, userInterface, userManagement and searchFilter all follow the leader. Every service registers to the server with its public IP and port number and for every registration on the server side, a Znode is created with its public IP and port number. Each service sends heartbeat to the server for every 5000 milliseconds letting the server know of its existence. On every request from the UI, the API server queries zookeeper to check the existence of a particular Znode. If the API server finds the Znode it takes the data from the Znode and forwards requests to that particular service. If a service is down, it fails to send the heartbeat to the server and hence the Znode will be deleted.  
+
+For more understanding on zookeeper please refer to the below links
+https://www.tutorialspoint.com/zookeeper/zookeeper_api.htm
+https://zookeeper.apache.org/
+
+# Improvements from the last milestone:
 
 * Continuous Integration and Continuous Deployment using Jenkins.
 Helps us make sure about the commits if they are safe and stable to the application.
@@ -68,4 +77,4 @@ Helps us make sure about the commits if they are safe and stable to the applicat
 Dockerizing the system dependency with the application has made it easy for continuous integration and deployment as well.
 
 * Service Discovery using Zookeeper.
-We removed lot of dependency in code about the hosts for deploying the services. Initially these were hardcoded to specific hosts. Now all the services use zookeeper to know about the address of a service.
+We removed a lot of dependency in code about the hosts for deploying the services. Initially, these were hardcoded to specific hosts. Now all the services use zookeeper to know about the address of service.
