@@ -54,10 +54,6 @@ Any user can pull the docker image and run it in a docker environment to get the
 
 The application can be accessed at http://149.165.170.200:3000
 
-
-
-## 2. Zookeeper: Service Discovery
-
 # What is a zookeeper?
 ZooKeeper is a distributed coordination service to manage a large set of hosts. Co-ordinating and managing a service in a distributed environment is a complicated process. ZooKeeper solves this issue with its simple architecture and API.
 
