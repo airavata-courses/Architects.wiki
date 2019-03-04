@@ -62,6 +62,7 @@ A server(leader) runs in a separate instance and the services --addProjects, api
 
 For more understanding on zookeeper please refer to the below links
 https://www.tutorialspoint.com/zookeeper/zookeeper_api.htm
+
 https://zookeeper.apache.org/
 
 # Improvements from the last milestone:
