@@ -14,11 +14,11 @@
 * There are 5 different Virtual Machines on the jetstream which we have used to build and deploy our services using jenkins.
 
 VMs: 
-project module: ssh ubuntu@149.165.169.58
-api module: ssh ubuntu@149.165.168.94
-ui module: ssh ubuntu@149.165.170.200
-search module: ssh ubuntu@149.165.169.54
-user module: ssh ubuntu@149.165.157.205 
+project module: ubuntu@149.165.169.58
+api module: ubuntu@149.165.168.94
+ui module: ubuntu@149.165.170.200
+search module: ubuntu@149.165.169.54
+user module: ubuntu@149.165.157.205 
 
 * Dockers are used to containerize and have sandbox for each services with required dependency on the above VMs.
 
@@ -57,3 +57,15 @@ Application can be accessed at: http://149.165.170.200:3000
 
 
 ## 2. Zookeeper: Service Discovery
+
+
+# Improvements from last milestone:
+
+* Continuous Integration and Continuous Deployment using Jenkins.
+Helps us make sure about the commits if they are safe and stable to the application.
+
+* Removal of Installation Documents and Overhead using DOCKER.
+Dockerizing the system dependency with the application has made it easy for continuous integration and deployment as well.
+
+* Service Discovery using Zookeeper.
+We removed lot of dependency in code about the hosts for deploying the services. Initially these were hardcoded to specific hosts. Now all the services use zookeeper to know about the address of a service.
