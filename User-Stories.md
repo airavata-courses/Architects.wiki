@@ -1,4 +1,4 @@
-** USE CASES OF THE APPLICATION:
+# USE CASES OF THE APPLICATION:
 
 1. Users should be able to see all the available projects once he visits the landing page. The user should also be able to search for the projects/ Organization of his choice.
 2. Users should be able to register to the application by providing set of his/her details.
