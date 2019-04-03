@@ -18,8 +18,9 @@ Our jenkins server is running on http://149.165.171.32:8080/
 
 > Peer reviewers, please use below mentioned credentials:
 
-> username: ci-admin
-> password: admin
+ username: ci-admin
+
+ password: admin
 
 Our website is hosted on http://149.165.170.200:3000/
 
