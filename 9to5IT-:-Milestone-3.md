@@ -34,3 +34,4 @@ Our website is hosted on http://149.165.170.200:3000/
 Each of our micro-services is deployed as pod(s). Pods are grouped by the type of microservice and a kubernetes service is created for each type. This service is exposed to the ingress api server through internal ports. The ingress api server of kubernetes is exposed to the outside world through an external port and it redirects traffic to all our web services.
 
 
+[JMeter Load testing](https://github.com/airavata-courses/Architects/wiki/3.b-Jmeter-Test)
