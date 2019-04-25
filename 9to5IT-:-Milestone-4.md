@@ -15,6 +15,6 @@
 
 ## Challenges Faced
 * MongoDB connection from Kubernetes on ubuntu VMs with the default Docker.
--> Fix, converted VMs to CentOS and installed Docker.
+* * Fix, converted VMs to CentOS and installed Docker.
 * 
 
