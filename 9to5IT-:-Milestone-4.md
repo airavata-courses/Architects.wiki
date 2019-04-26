@@ -3,18 +3,20 @@
 
 ## Task Accomplished
 * Google OAuth Login.
-* Blue - Green Deployment spread across IU and TACC using HAProxy. 
+* Load balancing using haproxy
+* Blue - Green Deployment spread across IU and TACC. 
 * CI/CD for Blue - Green Deployment using Jenkins.
 
 ## Relative Improvements
 * Increased Robustness- Fault tolerance by spanning deployments across multiple networks.
 * Increased Scalability from highly available multiple replicas and improved Load Balancing by HAProxy.
-* Traffic control from version management from Blue Green deployment.
 * Password Management made easy using Google OAuth.
-* Elegant and User friendly UI.
+* Elegant and User-friendly UI.
 
 ## Challenges Faced
 * MongoDB connection from Kubernetes on ubuntu VMs with the default Docker.
-* * Fix, converted VMs to CentOS and installed Docker.
-* 
+* Fix, converted VMs to CentOS and installed Docker.
+* Handling tokens with google auth.
+* Deploying kubernetes configuration files through jenkins.
+
 
