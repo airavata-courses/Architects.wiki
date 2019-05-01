@@ -10,7 +10,7 @@
 ## Authenticating using open id connect
 Authentication is implemented in 9to5it using Google OAuth. Users can use their google accounts to login to our website.
 
-The link to access our application is http://149.165.171.44
+The link to access our application is http://js-171-205.jetstream-cloud.org:30008/
 
 ## Load balancing using haproxy
 Haproxy is used to implement load balancing across multiple clouds. Haproxy checks the availability of the application on a particular cloud and redirects the traffic to production if it is in working state or redirects the traffic to backup if the production fails. The configuration for haproxy is located at /etc/harproxy/haproxy.cfg.  
